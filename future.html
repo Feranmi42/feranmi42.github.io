@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Oluwaferanmi Odugboye | Future Goals &amp; Projects</title>
+<link rel="stylesheet" href="style.css">
+
+<header>
+<nav><a class="logo" href="index.html#home">O<span>O</span><i>.</i></a><div><a href="index.html#home">Home</a><a href="index.html#about">About</a><a href="index.html#projects">Projects</a><a href="index.html#experience">Experience</a><a href="index.html#education">Education</a><a class="active" aria-current="page" href="future.html">Future Goals ↗</a></div><a class="btn" href="index.html#contact">Get in touch　↗</a></nav></header>
+<main class="future">
+<section><small>Research interests / AI safety</small>
+<h1>Future Goals<br><span>&amp; Projects</span></h1>
+
+<h3>Can a student solve the next problem without AI?</h3>
+
+<p>That’s the question I want to study. A student can submit working code and still struggle to explain why it works. I’m interested in what happens over time when AI handles the parts of an assignment that give students practice making decisions.</p>
+
+<p>Dan Shipper’s <cite>AI &amp; I</cite> podcast got me thinking about which parts of our work we hand off to AI. In education, I want to understand when that handoff helps students learn and when it costs them a chance to practice.</p>
+<a class="btn primary" href="#ideas">Explore project ideas　↓</a></section>
+
+<section id="ideas"><small>Proposed work / Next 6–12 months</small>
+
+<h2>Projects I want to build</h2>
+<div class="grid"><div>
+<h3>01 / A tutor that gives hints in stages</h3>
+
+<p>I want to design a tutor that asks students to explain their first attempt, then adjusts its hints to what they already understand. I’d test it by asking students to solve a similar problem independently a week later.</p></div>
+<div class="demo"><small>Try a sample hint</small>
+<h3>Why does this C++ loop go too far?</h3>
+<pre>int a[] = {4, 7, 9};
+for (int i = 0; i &lt;= 3; ++i)
+    cout &lt;&lt; a[i];</pre>
+<p id="hint" aria-live="polite">Write down every value of i that reaches the loop body.</p>
+<button class="btn primary" id="next">Show a hint →</button></div></div>
+
+<details open>
+<summary>02 / An AI use journal<em>Data systems · Transparency · Academic integrity</em></summary>
+
+<p>I’d build a student-controlled record of when AI was used, what it suggested, and how the student checked the result. Students could share a short disclosure with an assignment while keeping their private drafts to themselves.</p></details>
+
+<details open>
+<summary>03 / Measuring independent learning<em>Machine learning evaluation · Education policy</em></summary>
+
+<p>I’d work with educators to compare different assignment guidelines. With student consent, I’d measure how accurately students explain their reasoning, catch misleading suggestions, and transfer a skill to new problems. I’d use those results to refine the hints and publish an evaluation toolkit other educators could test.</p></details></section>
+<section><small>Looking ahead</small>
+<h2>From engineering to entrepreneurship</h2>
+
+<h3>My first year after graduation</h3>
+<p>I hope to work in software engineering or applied AI safety research, building data systems and learning how to evaluate machine learning models in the classroom. I’d also like to contribute to open-source evaluation tools.</p>
+
+<h3>Five years after graduation</h3>
+<p>Moving to the United States at 16 made me think about how access to technology shapes what young people get to create. I hope to lead a venture that brings computing opportunities to young Black students in Nigeria and underserved communities in the U.S.</p>
+
+<p>One direction I’d like to explore with educators and local language communities is building and testing language models for African languages so more students can learn in languages they use every day.</p>
+<div class="actions"><a class="btn primary" href="index.html#contact">Get in touch ↗</a><a href="index.html#projects">My current projects →</a></div></section></main>
+
+<script>
+const steps = [
+ ['Write down every value of i that reaches the loop body.', 'Show a hint →'],
+ ['Three elements have indices 0, 1, and 2. What happens when i equals 3?', 'Reveal explanation →'],
+ ['The loop tries to read a[3], outside the array. Use i < 3 to stop after index 2. How would the condition change for five elements?', 'Start again ↺']
+]
+let step = 0
+const next = document.getElementById('next')
+next.onclick = () => {
+ step = (step + 1) % steps.length
+ document.getElementById('hint').textContent = steps[step][0]
+ next.textContent = steps[step][1]
+}
+</script></html>
